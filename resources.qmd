@@ -10,6 +10,19 @@ listing:
 
 **Page under construction**
 
+## Harmony
+
+https://slowkow.com/notes/
+
+
+## Network analysis sin R
+
+[Static and dynamic network visualization with R](https://kateto.net/network-visualization)
+
+[Networl tutorials](https://kateto.net/tutorials/)
+
+[Network plot from expression data in R using igraph](https://www.biostars.org/p/285296/)
+
 ## Module identification
 
 [WGCNA]()
